@@ -3,7 +3,7 @@
 #include <stdbool.h>
 extern uint16_t keymaps[][MATRIX_ROWS][MATRIX_COLS];
 
-enum layers { MAC_BASE, MAC_FN, MAC_TENKEY, MAC_NAV, WIN_BASE, WIN_FN };
+enum layers { MAC_BASE, MAC_FN, MAC_TENKEY, MAC_NAV, MAC_FUNCTIONKEY, WIN_BASE, WIN_FN };
 enum custom_keycodes {
     SET_WIN = 0x5F00,
     SET_MAC,
@@ -13,6 +13,7 @@ enum custom_keycodes {
     MOVE_NAV_SHIFT,
     MOVE_NAV_CTRL_SHIFT,
     MOVE_TENKEY,
+    MOVE_FUNCTIONKEY,
 };
 
 // 長押しキー制御

@@ -30,6 +30,8 @@ static PROGMEM comb_keys_t
     move_navlayer_shift_s_d_f_combo = {KC_S, KC_D, KC_F, COMBO_END},
     // s + fでctrl+shift+矢印レイヤーに移行する
     move_navlayer_ctrl_shift_s_f_combo = {KC_S, KC_F, COMBO_END},
+    // s + cでファンクションキーレイヤーに移行する
+    move_functionkeylayer_s_c_combo = {KC_S, KC_C, COMBO_END},
     move_tenkeylayer_w_e_f_combo = {KC_W, KC_E, COMBO_END};
 
 // comboを追加する場合、config.hの設定も変更すること
@@ -53,5 +55,6 @@ combo_t key_combos[COMBO_COUNT] = {
     COMBO(move_navlayer_s_d_combo, MOVE_NAV),
     COMBO(move_navlayer_shift_s_d_f_combo, MOVE_NAV_SHIFT),
     COMBO(move_navlayer_ctrl_shift_s_f_combo, MOVE_NAV_CTRL_SHIFT),
+    COMBO(move_functionkeylayer_s_c_combo, MOVE_FUNCTIONKEY),
     COMBO(move_tenkeylayer_w_e_f_combo, MOVE_TENKEY),
 };

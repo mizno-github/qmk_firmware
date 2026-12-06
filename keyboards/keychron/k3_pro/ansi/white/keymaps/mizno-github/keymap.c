@@ -138,6 +138,9 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
         case MOVE_TENKEY:
             xprintf("set tenkey\n");
             return io_layer(record, (int)MAC_TENKEY);
+        case MOVE_FUNCTIONKEY:
+            xprintf("set functionkey\n");
+            return io_layer(record, (int)MAC_FUNCTIONKEY);
         case SET_MAC:
             xprintf("is mac\n");
             change_os_mode(SET_MAC);
@@ -204,6 +207,15 @@ uint16_t keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
           KC_TRNS,  KC_NO,    KC_TRNS,  KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,              KC_TRNS,
           KC_TRNS,  KC_TRNS,  KC_NO,    KC_TRNS,  KC_TRNS,  KC_NO,    KC_LEFT,  KC_DOWN,  KC_UP,    KC_RGHT,  KC_NO,    KC_NO,              KC_TRNS,            KC_TRNS,
           KC_TRNS,            KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,              KC_TRNS,  KC_TRNS,  KC_TRNS,
+          KC_TRNS,  KC_TRNS,  KC_TRNS,                                KC_TRNS,                                KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS
+       ),
+
+     [MAC_FUNCTIONKEY] = LAYOUT_ansi_84(
+          KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,
+          KC_TRNS,  KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_NO,    KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,            KC_TRNS,
+          KC_TRNS,  KC_NO,    KC_TRNS,  KC_NO,    KC_TRNS,  KC_NO,    KC_NO,    KC_F7,    KC_F8,    KC_F9,    KC_NO,    KC_NO,    KC_NO,    KC_NO,              KC_TRNS,
+          KC_TRNS,  KC_TRNS,  KC_NO,    KC_TRNS,  KC_TRNS,  KC_NO,    KC_NO,    KC_F4,    KC_F5,    KC_F6,    KC_F10,   KC_NO,              KC_TRNS,            KC_TRNS,
+          KC_TRNS,            KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_NO,    KC_F10,   KC_F1,    KC_F2,    KC_F3,    KC_F10,             KC_TRNS,  KC_TRNS,  KC_TRNS,
           KC_TRNS,  KC_TRNS,  KC_TRNS,                                KC_TRNS,                                KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS
        ),
 
