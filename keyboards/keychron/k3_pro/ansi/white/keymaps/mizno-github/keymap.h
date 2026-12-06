@@ -11,6 +11,7 @@ enum custom_keycodes {
     SET_CTRL,
     MOVE_NAV,
     MOVE_NAV_SHIFT,
+    MOVE_NAV_CTRL_SHIFT,
     MOVE_TENKEY,
 };
 

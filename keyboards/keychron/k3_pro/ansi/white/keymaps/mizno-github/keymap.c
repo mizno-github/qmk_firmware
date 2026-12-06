@@ -126,6 +126,15 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
                 unregister_mods(MOD_BIT(KC_LSFT));
             }
             return io_layer(record, (int)MAC_NAV);
+        case MOVE_NAV_CTRL_SHIFT: {
+            uint8_t ctrl_mod = ((int)os_type == (int)BASE_MAC) ? 8 : 16;
+            if (record->event.pressed) {
+                register_mods(MOD_BIT(KC_LSFT) | ctrl_mod);
+            } else {
+                unregister_mods(MOD_BIT(KC_LSFT) | ctrl_mod);
+            }
+            return io_layer(record, (int)MAC_NAV);
+        }
         case MOVE_TENKEY:
             xprintf("set tenkey\n");
             return io_layer(record, (int)MAC_TENKEY);
